@@ -17,7 +17,7 @@ Esto es del programa de flotilla y empleados: **no uses la marca "Mendoza Cars" 
 
 ## Cómo publicar un cambio (cada vez)
 1. Edita `index.html`.
-2. **Sube la versión de `CACHE` en `sw.js`** (ahora `cotizador-otd-v9` → `v10`, etc.).
+2. **Sube la versión de `CACHE` en `sw.js`** (ahora `cotizador-otd-v10` → `v11`, etc.).
 3. Prueba localmente: `python3 -m http.server 8000` y abre `http://localhost:8000`. Revisa que no haya errores en la consola, que la vista previa se vea bien y que los totales cuadren (ver "Matemática").
 4. Commit con mensaje corto en español y `git push origin main`. Se publica en ~1 minuto.
 5. Dile a Carlos: "Ya está. Cierra el cotizador y ábrelo otra vez."
